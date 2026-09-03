@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="./github-banner.png" width="100%"/>
+</div>
+
 <h1 align="center">Hi 👋, I'm Kazal Barman</h1>
 <h3 align="center">A passionate frontend developer from Bangladesh</h3>
 
