@@ -2,7 +2,12 @@
   <img src="./banner.jpeg" width="100%"/>
 </div>
 
-<h1 align="center">Hi 👋, I'm Kazal Barman</h1>
+<h1 align="center">Hi 👋, I'm Kazal Barman</h1><p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=1000&color=2563EB&center=true&vCenter=true&width=700&lines=Junior+Full+Stack+Developer;React.js+%7C+Next.js+%7C+TypeScript;JavaScript+%7C+Tailwind+CSS;Node.js+%7C+Express.js+%7C+MongoDB;REST+API+%7C+JWT+Authentication;Responsive+Web+Design"
+    alt="Typing Animation"
+  />
+</p>
 <h3 align="center">A passionate frontend developer from Bangladesh</h3>
 
 <h3 align="left">Connect with me:</h3>
